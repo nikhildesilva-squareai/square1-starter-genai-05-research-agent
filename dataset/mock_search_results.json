@@ -1,0 +1,132 @@
+{
+  "northwind atlas pricing tiers": [
+    {
+      "title": "Northwind Atlas \u2014 About us",
+      "url": "https://example.com/northwind-atlas/about",
+      "snippet": "Founded in 2021, Northwind Atlas helps teams visualise product analytics. The company is headquartered in Lisbon."
+    },
+    {
+      "title": "Northwind Atlas \u2014 Pricing",
+      "url": "https://example.com/northwind-atlas/pricing",
+      "snippet": "Northwind Atlas offers three paid tiers: Starter at $29/month, Growth at $99/month, and Scale at $399/month. A free 14-day trial is available on all tiers."
+    },
+    {
+      "title": "Atlas Mountains travel guide",
+      "url": "https://example.com/travel/atlas-mountains",
+      "snippet": "The Atlas Mountains stretch across Morocco, Algeria and Tunisia, with the highest peak at Toubkal."
+    }
+  ],
+  "quillpad library founder year": [
+    {
+      "title": "Quillpad alternatives in 2024",
+      "url": "https://example.com/blog/quillpad-alternatives",
+      "snippet": "Looking for a Quillpad alternative? We compare five popular markdown editors on speed and plugin support."
+    },
+    {
+      "title": "Quillpad \u2014 Project history",
+      "url": "https://example.com/quillpad/history",
+      "snippet": "Quillpad was created in 2019 by Mara Velasquez as a weekend project and open-sourced under the MIT licence the following year."
+    }
+  ],
+  "cendrel-7 context window size": [
+    {
+      "title": "Cendrel-7 model card",
+      "url": "https://example.com/cendrel/7/model-card",
+      "snippet": "Cendrel-7 supports a context window of 128,000 tokens and a maximum output of 8,000 tokens per request."
+    },
+    {
+      "title": "Cendrel-3 model card (legacy)",
+      "url": "https://example.com/cendrel/3/model-card",
+      "snippet": "Cendrel-3, released in 2022, supported a context window of 4,000 tokens."
+    }
+  ],
+  "tidewave app monthly active users 2024": [
+    {
+      "title": "Tidewave 2022 annual review",
+      "url": "https://example.com/tidewave/2022-review",
+      "snippet": "Tidewave ended 2022 with 4 million monthly active users."
+    },
+    {
+      "title": "Tidewave 2024 annual review",
+      "url": "https://example.com/tidewave/2024-review",
+      "snippet": "In 2024 Tidewave crossed 12 million monthly active users, up from 7.5 million the year before."
+    }
+  ],
+  "solera task tracker event store database": [
+    {
+      "title": "Solera mobile app redesign",
+      "url": "https://example.com/solera/blog/redesign",
+      "snippet": "Our 2023 mobile redesign focused on a cleaner inbox and faster cold-start times."
+    },
+    {
+      "title": "How Solera scaled its event store",
+      "url": "https://example.com/solera/engineering/event-store",
+      "snippet": "Solera's event store is built on PostgreSQL, using logical replication to fan events out to read replicas."
+    }
+  ],
+  "verdant cloud eu healthcare data certification": [
+    {
+      "title": "Verdant Cloud \u2014 Status page",
+      "url": "https://example.com/verdant/status",
+      "snippet": "All systems operational. Last incident resolved 14 days ago."
+    },
+    {
+      "title": "Verdant Cloud \u2014 Compliance",
+      "url": "https://example.com/verdant/compliance",
+      "snippet": "Verdant Cloud is ISO 27001 certified and holds HDS (Hebergeur de Donnees de Sante) certification for hosting EU healthcare data."
+    }
+  ],
+  "pinewood api free tier rate limit": [
+    {
+      "title": "Pinewood API \u2014 Changelog",
+      "url": "https://example.com/pinewood/docs/changelog",
+      "snippet": "v3.2 adds webhook retries and a new /search endpoint."
+    },
+    {
+      "title": "Pinewood API \u2014 Rate limits",
+      "url": "https://example.com/pinewood/docs/rate-limits",
+      "snippet": "The free tier is limited to 60 requests per minute. Paid tiers raise this to 600 (Pro) and 6,000 (Enterprise)."
+    }
+  ],
+  "halcyon game engine programming language": [
+    {
+      "title": "Halcyon Engine \u2014 Showcase",
+      "url": "https://example.com/halcyon/showcase",
+      "snippet": "See ten indie titles shipped on Halcyon in the last year, from puzzle games to platformers."
+    },
+    {
+      "title": "Halcyon Engine \u2014 Technical overview",
+      "url": "https://example.com/halcyon/tech",
+      "snippet": "The Halcyon engine core is written in Rust, with a C API for embedding and Lua bindings for gameplay scripting."
+    }
+  ],
+  "orchard mini speaker warranty period": [
+    {
+      "title": "Orchard Mini \u2014 Support & warranty",
+      "url": "https://example.com/orchard/mini/warranty",
+      "snippet": "The Orchard Mini comes with a 24-month limited warranty covering manufacturing defects."
+    },
+    {
+      "title": "Orchard Mini \u2014 Specs",
+      "url": "https://example.com/orchard/mini/specs",
+      "snippet": "Battery life is rated at 18 hours; the unit weighs 310 grams and is IP67 water resistant."
+    }
+  ],
+  "brightloom ai conference 2024 city attendees": [
+    {
+      "title": "Brightloom 2023 \u2014 Recap",
+      "url": "https://example.com/brightloom/2023-recap",
+      "snippet": "Brightloom 2023 was held in Helsinki with 3,100 attendees."
+    },
+    {
+      "title": "Brightloom \u2014 Call for speakers",
+      "url": "https://example.com/brightloom/cfp",
+      "snippet": "Submit your talk proposal for next year's Brightloom. Submissions close in March."
+    },
+    {
+      "title": "Brightloom 2024 \u2014 Recap",
+      "url": "https://example.com/brightloom/2024-recap",
+      "snippet": "Brightloom 2024 returned to Helsinki and welcomed 4,200 attendees across three days of talks and workshops."
+    }
+  ]
+}

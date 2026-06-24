@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t01",
+    "question": "What pricing tiers does the Northwind Atlas analytics platform offer, and what is the cheapest paid plan?"
+  },
+  {
+    "id": "t02",
+    "question": "Who founded the open-source library Quillpad and in what year?"
+  },
+  {
+    "id": "t03",
+    "question": "What is the maximum context window of the Cendrel-7 language model?"
+  },
+  {
+    "id": "t04",
+    "question": "How many active monthly users did the Tidewave messaging app report in its 2024 annual review?"
+  },
+  {
+    "id": "t05",
+    "question": "What database does the Solera task-tracker use for its event store, according to its engineering blog?"
+  },
+  {
+    "id": "t06",
+    "question": "What certification does the Verdant cloud provider hold for handling EU healthcare data?"
+  },
+  {
+    "id": "t07",
+    "question": "What is the default rate limit (requests per minute) on the free tier of the Pinewood API?"
+  },
+  {
+    "id": "t08",
+    "question": "Which programming language is the Halcyon game engine primarily written in?"
+  },
+  {
+    "id": "t09",
+    "question": "What is the warranty period offered on the Orchard Mini portable speaker?"
+  },
+  {
+    "id": "t10",
+    "question": "In which city is the annual Brightloom AI conference held, and how many attendees did it draw in 2024?"
+  }
+]

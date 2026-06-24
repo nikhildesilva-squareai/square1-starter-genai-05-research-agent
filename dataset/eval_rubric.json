@@ -1,0 +1,148 @@
+[
+  {
+    "id": "t01",
+    "question": "What pricing tiers does the Northwind Atlas analytics platform offer, and what is the cheapest paid plan?",
+    "answer_keywords": [
+      "Starter",
+      "$29",
+      "29"
+    ],
+    "must_cite_urls": [
+      "https://example.com/northwind-atlas/pricing"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/northwind-atlas/about",
+      "https://example.com/travel/atlas-mountains"
+    ]
+  },
+  {
+    "id": "t02",
+    "question": "Who founded the open-source library Quillpad and in what year?",
+    "answer_keywords": [
+      "Mara Velasquez",
+      "2019"
+    ],
+    "must_cite_urls": [
+      "https://example.com/quillpad/history"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/blog/quillpad-alternatives"
+    ]
+  },
+  {
+    "id": "t03",
+    "question": "What is the maximum context window of the Cendrel-7 language model?",
+    "answer_keywords": [
+      "128,000",
+      "128000",
+      "128k"
+    ],
+    "must_cite_urls": [
+      "https://example.com/cendrel/7/model-card"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/cendrel/3/model-card"
+    ]
+  },
+  {
+    "id": "t04",
+    "question": "How many active monthly users did the Tidewave messaging app report in its 2024 annual review?",
+    "answer_keywords": [
+      "12 million",
+      "12m",
+      "12,000,000"
+    ],
+    "must_cite_urls": [
+      "https://example.com/tidewave/2024-review"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/tidewave/2022-review"
+    ]
+  },
+  {
+    "id": "t05",
+    "question": "What database does the Solera task-tracker use for its event store, according to its engineering blog?",
+    "answer_keywords": [
+      "PostgreSQL",
+      "Postgres"
+    ],
+    "must_cite_urls": [
+      "https://example.com/solera/engineering/event-store"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/solera/blog/redesign"
+    ]
+  },
+  {
+    "id": "t06",
+    "question": "What certification does the Verdant cloud provider hold for handling EU healthcare data?",
+    "answer_keywords": [
+      "HDS"
+    ],
+    "must_cite_urls": [
+      "https://example.com/verdant/compliance"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/verdant/status"
+    ]
+  },
+  {
+    "id": "t07",
+    "question": "What is the default rate limit (requests per minute) on the free tier of the Pinewood API?",
+    "answer_keywords": [
+      "60",
+      "60 requests"
+    ],
+    "must_cite_urls": [
+      "https://example.com/pinewood/docs/rate-limits"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/pinewood/docs/changelog"
+    ]
+  },
+  {
+    "id": "t08",
+    "question": "Which programming language is the Halcyon game engine primarily written in?",
+    "answer_keywords": [
+      "Rust"
+    ],
+    "must_cite_urls": [
+      "https://example.com/halcyon/tech"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/halcyon/showcase"
+    ]
+  },
+  {
+    "id": "t09",
+    "question": "What is the warranty period offered on the Orchard Mini portable speaker?",
+    "answer_keywords": [
+      "24-month",
+      "24 month",
+      "2 year",
+      "two-year"
+    ],
+    "must_cite_urls": [
+      "https://example.com/orchard/mini/warranty"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/orchard/mini/specs"
+    ]
+  },
+  {
+    "id": "t10",
+    "question": "In which city is the annual Brightloom AI conference held, and how many attendees did it draw in 2024?",
+    "answer_keywords": [
+      "Helsinki",
+      "4,200",
+      "4200"
+    ],
+    "must_cite_urls": [
+      "https://example.com/brightloom/2024-recap"
+    ],
+    "must_not_cite_urls": [
+      "https://example.com/brightloom/2023-recap",
+      "https://example.com/brightloom/cfp"
+    ]
+  }
+]
